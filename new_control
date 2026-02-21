@@ -1,0 +1,12 @@
+Package: sdk-connectivity-tool
+Version: 0.4.21+0m7
+Architecture: armel
+Maintainer: Nokia <I_EXT_HARMATTAN_DEVELOPERS@nokia.com>
+Installed-Size: 252
+Depends: dropbear-common, dropbear-server, libqt4-core (>= 4.5), libqt4-gui (>= 4.5), x11vnc
+Provides: sdk-connectivity-tool
+Section: user/development
+Priority: optional
+Description: SDK Connectivity
+ Lightweight and robust way to ease developer access to Maemo/Harmattan device.
+Bugtracker: https://bugs.maemo.org/buglist.cgi?component=madde

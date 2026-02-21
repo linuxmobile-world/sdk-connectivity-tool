@@ -1,0 +1,8 @@
+*.tar.gz
+*.deb
+debian-binary
+*sums
+*inst
+*rm
+control/
+_aegis
